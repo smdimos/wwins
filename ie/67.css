@@ -1,0 +1,19 @@
+div.corobis .nav {
+	behavior: url(/html/ie/display-table.min.htc);
+	-dt-display: table;
+}
+div.corobis .nav .numbercell {
+	behavior: url(/html/ie/display-table.min.htc);
+	-dt-display: table-cell;
+}
+div.corobis {
+	/*behavior: url(/html/ie/PIE.htc);*/
+}
+div.corobis .imgbar {
+	behavior: url(/html/ie/display-table.min.htc);
+	-dt-display: table-row;
+}
+div.corobis .imgbar .item {
+	behavior: url(/html/ie/display-table.min.htc);
+	-dt-display: table-cell;
+}
